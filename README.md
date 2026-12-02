@@ -48,6 +48,10 @@ These assumptions keep the guide focused on the government's actual authority in
 - **State the limits.** Every field rule should identify meaningful exceptions and unresolved questions.
 - **Correct the guide publicly.** When an entry is wrong or outdated, fix it and preserve the history through Git.
 
+## Initiatives
+
+The [Initiatives section](docs/initiatives/index.md) examines systemic oversight questions and potential reforms separately from individual investigations. Before independently advancing a reform proposal, we assess existing efforts and consult relevant stakeholders to identify opportunities for collaboration and avoid unnecessary duplication.
+
 ## Repository architecture
 
 This repository is the **canonical public-source repository** for the Public Oversight Coalition under the **Public Oversight Coalition** organization.
