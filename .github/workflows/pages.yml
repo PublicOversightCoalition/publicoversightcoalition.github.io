@@ -70,6 +70,9 @@ jobs:
           python tools/registry/build_registry.py
           python tools/registry/build_registry.py --check
 
+      - name: Validate agency and audio-muting index
+        run: python tools/registry/validate_agency_index.py
+
       - name: Verify member backend config is not committed
         run: python tools/member_portal/render_config.py check docs
 
