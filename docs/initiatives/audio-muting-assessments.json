@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "CA",
+  "assessments": [
+    {
+      "agency_id": "CA-MUNI-CONCORD",
+      "research_status": "not_researched",
+      "deployment": "unknown",
+      "audio_muting_policy": "unknown",
+      "technical_mute_capability": "unknown",
+      "incident_consultations": "unknown",
+      "justification_required": "unknown",
+      "exceptions": [],
+      "sources": [],
+      "policy_revision_date": null,
+      "last_verified": null,
+      "notes": ""
+    },
+    {
+      "agency_id": "CA-MUNI-HEALDSBURG",
+      "research_status": "not_researched",
+      "deployment": "unknown",
+      "audio_muting_policy": "unknown",
+      "technical_mute_capability": "unknown",
+      "incident_consultations": "unknown",
+      "justification_required": "unknown",
+      "exceptions": [],
+      "sources": [],
+      "policy_revision_date": null,
+      "last_verified": null,
+      "notes": ""
+    }
+  ]
+}
