@@ -96,6 +96,9 @@ nav:
           - Edmond Police Department: oklahoma/investigations/edmond-police.md
           - Edmond evidence: evidence/oklahoma/edmond-police/index.md
       - Facility research: registry/index.md
+  - Initiatives:
+      - Overview: initiatives/index.md
+      - Body-Worn Camera Recording Integrity: initiatives/body-worn-camera-recording-integrity.md
   - Public Records:
       - Start here: open-government/public-records.md
       - California records & evidence preservation: california/public-records-evidence-preservation.md
