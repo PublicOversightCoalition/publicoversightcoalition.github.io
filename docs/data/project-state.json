@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-11-25",
+  "updated": "2026-12-09",
   "jurisdictions": {
     "active": 1,
     "development": 1,
@@ -49,15 +49,15 @@
       "id": "edmond-police",
       "title": "Edmond Police Department: Arrested, jailed, and vehicle impounded for alleged reckless driving in apparent violation of Oklahoma's sign-and-release statute",
       "status": "ACTIVE",
-      "phase": "EVIDENCE PUBLISHED · RECORDS PENDING",
+      "phase": "COMPLAINT SUBMITTED · ACKNOWLEDGMENT PENDING",
       "jurisdiction": "Oklahoma",
       "region": "EDMOND",
       "href": "oklahoma/investigations/edmond-police/",
       "lead": false,
-      "last_updated": "2026-11-24",
+      "last_updated": "2026-12-09",
       "question": "Why did the officer mark the defendant's signature line Jailed rather than obtain a promise to appear, and did the statutory release requirement apply?",
-      "summary": "We're examining apparent noncompliance with Oklahoma's mandatory release procedure and serious potential Fourth Amendment violations involving the arrest, detention, and vehicle seizure.",
-      "wire": "First citation exhibit published; additional records pending",
+      "summary": "A formal citizen complaint identifying 16 allegations and requesting supervisory review has been submitted. The department's response and additional records remain pending.",
+      "wire": "Formal citizen complaint submitted December 9; acknowledgment pending",
       "evidence_href": "evidence/oklahoma/edmond-police/"
     },
     {
