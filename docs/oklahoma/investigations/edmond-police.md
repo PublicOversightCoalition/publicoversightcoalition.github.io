@@ -1,5 +1,10 @@
 ---
 title: "Edmond Police Department: Arrested, jailed, and vehicle impounded for alleged reckless driving in apparent violation of Oklahoma's sign-and-release statute"
+social_title: "Delivery Driver Jailed in Apparent Violation of Oklahoma Law"
+social_description: 'Police jailed a delivery driver who reports he was never offered the chance to sign his citation. His vehicle was impounded; a formal complaint raises 16 allegations.'
+social_image_title: "Jailed instead of released."
+social_image_subtitle: "Apparent violation of Oklahoma's mandatory cite-and-release law."
+social_category: "Edmond, Oklahoma | Investigation"
 ---
 
 # Edmond Police Department: Arrested, jailed, and vehicle impounded for alleged reckless driving in apparent violation of Oklahoma's sign-and-release statute
