@@ -6,10 +6,16 @@ title: "Edmond Police Department: Arrested, jailed, and vehicle impounded for al
 
 **Jurisdiction:** Edmond, Oklahoma  
 **Incident date:** October 5, 2026  
-**Status:** ACTIVE · RECORDS PENDING  
-**Last updated:** 2026-11-24
+**Status:** ACTIVE · COMPLAINT SUBMITTED  
+**Last updated:** 2026-12-09
 
 [Back to Research & Investigations](../../investigations/index.md)
+
+## December 9, 2026: Formal complaint submitted
+
+Following a review of departmental records, police recordings, applicable laws and departmental policies, the Public Oversight Coalition submitted a formal citizen complaint to the Edmond Police Department's Professional Responsibility office.
+
+The complaint identifies 16 allegations and requests supervisory review and examination of evidentiary integrity. Acknowledgment and assignment of a complaint tracking number remain pending. These allegations have not been adjudicated or sustained by the department.
 
 ## What happened and why we opened this
 
@@ -35,6 +41,7 @@ The Coalition has obtained police narrative records, a citation, computer-aided 
 | October 9, 2026 | Initial public records request submitted |
 | October 29, 2026 | Initial narrative production; video access remained outstanding |
 | November 2026 | Police video obtained; follow-up records sought |
+| December 9, 2026 | Formal citizen complaint submitted; acknowledgment pending |
 
 The CAD interval is relevant to the sequence of decisions, but does not by itself establish the officer's reasoning or the legality of the tow. The citation entry and the reported lack of an opportunity to sign warrant separate review. The timing of additional witness information is also being examined against the arrest timeline.
 
@@ -105,6 +112,6 @@ Original records obtained through Oklahoma's Open Records Act are retained separ
 
 ## Next steps
 
-Reconcile the original records and recordings, establish the sequence of arrest and witness contact, review the applicable legal and policy authorities, and seek the department's response to specific evidence-based questions. Publish supported findings and privacy-reviewed evidence as appropriate.
+Await acknowledgment of the citizen complaint and the department's administrative response. Additional records remain outstanding, including evidence relevant to the timing of witness contact. Publish supported findings and privacy-reviewed evidence as appropriate.
 
 This is an incident-specific Oklahoma investigation, not an activation of a statewide Oklahoma Field Guide.
