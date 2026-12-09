@@ -4,6 +4,7 @@ from __future__ import annotations
 import hashlib
 import html
 import re
+import os
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urljoin, quote
@@ -61,7 +62,15 @@ def shorten(text, limit):
 
 def font(size, bold=False):
     name = "DejaVuSans-Bold.ttf" if bold else "DejaVuSans.ttf"
-    return ImageFont.truetype(name, size)
+    candidates = [name, str(Path("/usr/share/fonts/truetype/dejavu") / name),
+                  str(Path(os.environ.get("WINDIR", "C:/Windows")) / "Fonts" / ("arialbd.ttf" if bold else "arial.ttf")),
+                  "/System/Library/Fonts/Supplemental/" + ("Arial Bold.ttf" if bold else "Arial.ttf")]
+    for candidate in candidates:
+        try:
+            return ImageFont.truetype(candidate, size)
+        except OSError:
+            pass
+    return ImageFont.load_default(size=size)
 
 
 def wrap(draw, text, face, width):
@@ -133,7 +142,7 @@ def category_for(url):
 
 
 def on_post_page(output, page, config):
-    if MEMBER.search(page.url):
+    if MEMBER.search(page.url) or re.search(r'<meta\s+name=["\']robots["\']\s+content=["\'][^"\']*noindex', output, re.I):
         return output
     content = Content()
     content.feed(output)
@@ -145,7 +154,7 @@ def on_post_page(output, page, config):
     image_title = clean(meta.get("social_image_title") or title)
     subtitle = clean(meta.get("social_image_subtitle") or description)
     category = clean(meta.get("social_category") or category_for(page.url))
-    canonical = urljoin(config.site_url, quote(page.url, safe="/"))
+    canonical = page.canonical_url or urljoin(config.site_url, quote(page.url, safe="/%"))
     # Content-addressed names make edited cards cache-bust automatically.
     key = hashlib.sha256(repr((canonical, image_title, subtitle, category, "v1")).encode()).hexdigest()[:24]
     relative = f"assets/social/{key}.png"
