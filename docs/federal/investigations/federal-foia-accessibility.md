@@ -5,7 +5,7 @@ title: "Federal FOIA Accessibility and Requester Privacy"
 # Federal FOIA Accessibility and Requester Privacy
 
 **Jurisdiction:** Federal, nationwide  
-**Status:** ACTIVE · INITIAL RESEARCH  
+**Status:** ACTIVE · RECORDS PENDING  
 **Opened:** November 25, 2026
 
 [Back to Research & Investigations](../../investigations/index.md)
@@ -37,8 +37,14 @@ The Coalition is examining whether federal records-request procedures create unn
 
 The EPA portal registration and security screens, and the agency listing on FOIA.gov, are initial research leads. We will preserve sanitized copies and compare the observed steps with published rules. We have not established that documentary identity verification is required for ordinary requests, that any particular requirement is unlawful, or that agencies intended to obstruct access.
 
+## December 11, 2026: Successful minimal-contact submission
+
+The Coalition successfully submitted a nonpersonal EPA records request through FOIA.gov using a preferred name, an organization name and an email address. No mailing address, telephone number or identity document was supplied. The portal issued a submission receipt. This is a positive, practical accessibility finding for this EPA submission route, not proof of anonymous network access or a government-wide practice. The request also sought news media classification and a fee waiver, both still pending.
+
+The submission supports the [Iowa Army Ammunition Plant investigation](iowa-army-ammunition-plant.md). EPA acknowledgment and actual processing remain to be verified. The portal terms disclose network traffic monitoring and possible restrictions for improper use; those terms remain within the scope of our review.
+
 ## Next steps
 
-Document actual intake workflows across agencies, seek written clarification of accommodations and identify rulemaking and administrative records explaining the requirements. No records request is represented as submitted at this stage.
+Document actual intake workflows across agencies, seek written clarification of accommodations and identify rulemaking and administrative records explaining the requirements. Track EPA acknowledgment and processing of the submitted request, and compare other agencies' procedures.
 
 The investigation concerns meaningful public access and requester privacy, not an attempt to bypass lawful security controls.
