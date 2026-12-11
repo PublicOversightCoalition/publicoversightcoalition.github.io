@@ -38,6 +38,10 @@ California is the initial scope. Potential applicability elsewhere is a later re
 
 The hearing includes testimony from California Public Defenders Association and ACLU California Action opposing broad officer discretion to stop recording. Their testimony is a lead for further consultation, not evidence that they endorse this initiative or are developing an equivalent bill.
 
+## Legislative research
+
+[Read our SB 691 legislative history and source register](sb691-legislative-history.md), including the amendment chronology, committee concerns and outstanding correspondence.
+
 ## Open questions
 
 - Is substantially similar legislation already being developed?
