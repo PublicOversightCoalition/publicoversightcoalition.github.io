@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "jurisdiction_id": "CA",
+  "agencies": [
+    {
+      "agency_id": "CA-MUNI-CONCORD",
+      "name": "City of Concord Police Department",
+      "type": "municipal",
+      "county_geoid": "06013",
+      "governing_jurisdiction": "City of Concord",
+      "facility_ids": [
+        "CA-013-F0004"
+      ],
+      "identity_source": "registry/data/facilities/concord-police.json"
+    },
+    {
+      "agency_id": "CA-MUNI-HEALDSBURG",
+      "name": "City of Healdsburg Police Department",
+      "type": "municipal",
+      "county_geoid": "06097",
+      "governing_jurisdiction": "City of Healdsburg",
+      "facility_ids": [
+        "CA-097-F0001"
+      ],
+      "identity_source": "registry/data/facilities/healdsburg-police.json"
+    }
+  ]
+}
