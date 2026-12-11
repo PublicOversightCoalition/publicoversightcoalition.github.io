@@ -5,7 +5,7 @@ title: "Iowa Army Ammunition Plant: Historical Storage and Regulatory Oversight"
 # Iowa Army Ammunition Plant: Historical Storage and Regulatory Oversight
 
 **Jurisdiction:** Federal, Iowa  
-**Status:** ACTIVE · INITIAL RESEARCH  
+**Status:** ACTIVE · RECORDS PENDING  
 **Opened:** November 25, 2026
 
 [Back to Research & Investigations](../../investigations/index.md)
@@ -36,8 +36,8 @@ These official sources are starting points for research, not findings of miscond
 
 Historical inspection reports, storage and temperature records, contractor warnings, corrective action records, permit history, interagency correspondence, disposal assessments and environmental sampling results.
 
-No records request is represented as submitted at this stage. No conclusion about preventability, legal compliance or contamination has been reached.
+On December 11, 2026, the Coalition submitted its first EPA FOIA request through FOIA.gov. The portal confirmed successful submission to EPA Headquarters. The request covers January 2009 onward, including directly relevant earlier records, and asks that EPA Region 7 and other responsive offices be searched. News media classification and a public-interest fee waiver were requested; neither has been granted yet. EPA acknowledgment, an agency tracking number and records production remain pending. No conclusion about preventability, legal compliance or contamination has been reached.
 
 ## Next steps
 
-Establish a dated source inventory, identify responsible custodians and prepare targeted Army and EPA records requests. Publish supported findings and privacy-reviewed evidence as the investigation develops.
+Await EPA acknowledgment, continue the dated source inventory and prepare a separate Army records request. Publish supported findings and privacy-reviewed evidence as the investigation develops.
