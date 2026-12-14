@@ -41,10 +41,18 @@ The EPA portal registration and security screens, and the agency listing on FOIA
 
 The Coalition successfully submitted a nonpersonal EPA records request through FOIA.gov using a preferred name, an organization name and an email address. No mailing address, telephone number or identity document was supplied. The portal issued a submission receipt. This is a positive, practical accessibility finding for this EPA submission route, not proof of anonymous network access or a government-wide practice. The request also sought news media classification and a fee waiver, both still pending.
 
-The submission supports the [Iowa Army Ammunition Plant investigation](iowa-army-ammunition-plant.md). EPA acknowledgment and actual processing remain to be verified. The portal terms disclose network traffic monitoring and possible restrictions for improper use; those terms remain within the scope of our review.
+The submission supports the [Iowa Army Ammunition Plant investigation](iowa-army-ammunition-plant.md). EPA subsequently assigned an official case number. The portal terms disclose network traffic monitoring and possible restrictions for improper use; those terms remain within the scope of our review.
+
+## December 14, 2026: Email acknowledgment verified
+
+EPA automatically provisioned a Public Access Link (PAL) account after submission. Attempting to access the account presented EPA Gateway security terms and a Login.gov pathway. Account activation and any further identity verification requirements have not been tested.
+
+EPA delivered its formal acknowledgment directly by email on December 14 without requiring PAL activation or Login.gov authentication. It confirmed assignment to Region 7 and invoked a consultation-based unusual circumstances extension. The Coalition contacted Region 7 by ordinary email to ask whether correspondence, determinations and responsive records can be delivered electronically without activating either account. It also requested confirmation of the fee waiver and news media classification and rolling production where practicable.
+
+Successful submission, agency acceptance and direct email acknowledgment are established for this request. Delivery of responsive records without additional authentication remains an open question. No conclusion about the entire federal FOIA system follows from this single test.
 
 ## Next steps
 
-Document actual intake workflows across agencies, seek written clarification of accommodations and identify rulemaking and administrative records explaining the requirements. Track EPA acknowledgment and processing of the submitted request, and compare other agencies' procedures.
+Document actual intake workflows across agencies, seek written clarification of accommodations and identify rulemaking and administrative records explaining the requirements. Track EPA's response to the delivery clarification and subsequent processing, and compare other agencies' procedures.
 
 The investigation concerns meaningful public access and requester privacy, not an attempt to bypass lawful security controls.
