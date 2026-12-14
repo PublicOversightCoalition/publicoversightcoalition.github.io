@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "jurisdictions": {
     "active": 1,
     "development": 1,
@@ -64,29 +64,29 @@
       "id": "iowa-army-ammunition-plant",
       "title": "Iowa Army Ammunition Plant: Historical Storage and Regulatory Oversight",
       "status": "ACTIVE",
-      "phase": "RECORDS PENDING",
+      "phase": "ACKNOWLEDGED · RECORDS PENDING",
       "jurisdiction": "Federal",
       "region": "IOWA",
       "href": "federal/investigations/iowa-army-ammunition-plant/",
       "lead": false,
-      "last_updated": "2026-12-11",
+      "last_updated": "2026-12-14",
       "question": "Could earlier inspection, storage controls or regulatory intervention have prevented the emergency?",
-      "summary": "We're examining historical inspections, storage conditions and corrective actions, separately from the emergency disposal decision. Our first EPA records request has been submitted.",
-      "wire": "EPA FOIA request submitted; acknowledgment pending"
+      "summary": "We're examining historical inspections, storage conditions and corrective actions, separately from the emergency disposal decision. EPA acknowledged our records request and assigned it to Region 7.",
+      "wire": "EPA acknowledgment December 14; consultation extension invoked"
     },
     {
       "id": "federal-foia-accessibility",
       "title": "Federal FOIA Accessibility and Requester Privacy",
       "status": "ACTIVE",
-      "phase": "SUBMISSION VERIFIED · RECORDS PENDING",
+      "phase": "EMAIL ACKNOWLEDGMENT VERIFIED · RECORDS PENDING",
       "jurisdiction": "Federal",
       "region": "NATIONWIDE",
       "href": "federal/investigations/federal-foia-accessibility/",
       "lead": false,
-      "last_updated": "2026-12-11",
+      "last_updated": "2026-12-14",
       "question": "Can a person without a mailing address, phone or identification meaningfully request nonpersonal federal records?",
-      "summary": "Our EPA request was successfully submitted through FOIA.gov with a preferred name and email, without a mailing address, telephone or identity document. Agency processing and other agencies remain under review.",
-      "wire": "Minimal-contact EPA submission successful; processing pending"
+      "summary": "EPA accepted our minimal-contact request and emailed its formal acknowledgment without requiring activation of a portal account. Records delivery without additional authentication remains unverified.",
+      "wire": "Email acknowledgment verified; delivery clarification requested"
     }
   ],
   "public_records": {
