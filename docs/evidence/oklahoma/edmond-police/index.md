@@ -43,3 +43,17 @@ See the [evidence integrity manifest](manifest.json) for the publication-copy fi
 **What this does not establish:** Whether probable cause existed, whether the statutory release conditions were met, or whether the seizure of the vehicle was reasonable. The record does not independently establish when every witness conversation occurred.
 
 **Publication treatment:** The motorist's name, date of birth and plate references, and driver's license numbers have been redacted. Other contextual information is retained, including the arrest location and incident reference. The original is retained separately. See the [integrity manifest](manifest.json) for the original and public-copy fingerprints.
+
+## EPD-003: Officer Smith's incident narrative
+
+[Open the redacted agency report (PDF, two pages)](epd-003-public.pdf)
+
+[Read the accessible narrative transcription](epd-003-smith-narrative.md)
+
+**Source:** Edmond Police Department case summary 2026-00063467, printed October 19, 2026. The two-paragraph narrative attributed to Officer Smith appears on page 2 of the two-page report.
+
+**What this establishes:** The officer's documented version of the alleged driving, arrest and witness telephone contact. The narrative does not by itself verify those allegations or establish when the witness call occurred.
+
+**Publication treatment:** The two-page agency PDF is permanently redacted to protect the motorist's name, home address, vehicle plate, citation number and arrest reference, and the witness's street address. The witness and officer names remain in the PDF. The companion transcription additionally masks the witness's name. The unredacted original is retained separately.
+
+**Integrity:** The [manifest](manifest.json) records the SHA-256 fingerprints of the original agency PDF and redacted publication PDF.

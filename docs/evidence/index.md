@@ -32,8 +32,8 @@ This library organizes the documents and data behind our investigations. Each pr
 <a class="evidence-collection" href="oklahoma/edmond-police/">
   <span class="evidence-collection__eyebrow">OKLAHOMA · EDMOND</span>
   <h2>Edmond Police Department</h2>
-  <p>Redacted municipal citation and dispatch report documenting the custody and impound-request timeline.</p>
-  <span class="evidence-collection__meta">2 exhibits · EPD-001 and EPD-002</span>
+  <p>Redacted citation, dispatch report, and Officer Smith's incident narrative documenting the arrest and supporting accounts.</p>
+  <span class="evidence-collection__meta">3 exhibits · EPD-001 through EPD-003</span>
 </a>
 
 </div>
