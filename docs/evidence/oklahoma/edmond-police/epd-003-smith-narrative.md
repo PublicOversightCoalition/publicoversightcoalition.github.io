@@ -11,9 +11,11 @@ title: "EPD-003: Officer Smith's incident narrative (redacted transcription)"
 
 [Back to Edmond evidence collection](index.md) | [Investigation context](../../../oklahoma/investigations/edmond-police.md)
 
+[Open the redacted agency report (PDF, two pages)](epd-003-public.pdf)
+
 ## The officer's account
 
-The following text reproduces the two narrative paragraphs attributed to Officer Smith in the agency-produced report. Paragraph breaks are retained; line wrapping has been adjusted for readability. Bracketed text replaces identifying information; no claims have been added to the officer's account. Original spelling and punctuation, including apparent errors, have otherwise been retained. Because this transcription was prepared from extractable report text rather than the original PDF bytes, readers should treat the agency PDF as the source of record.
+The following text reproduces the two narrative paragraphs attributed to Officer Smith in the agency-produced report. Paragraph breaks are retained; line wrapping has been adjusted for readability. Bracketed text replaces identifying information; no claims have been added to the officer's account. Original spelling and punctuation, including apparent errors, have otherwise been retained. The linked redacted PDF is the primary publication copy; this companion transcription additionally masks the witness's name.
 
 > On 10/05/26 at approximately 1853 hours I was assisting Capt. Collar with a traffic stop at the intersection of 5th and Rankin just east. While standing there with Capt. Collar and both Police vehicles parked with flashing lights on [MOTORIST] made his presence known. [MOTORIST] was south bound on Rankin and stopped at the stop sign at 5th and Rankin. I heard a vehicle behind me do 3 full revs and then drop the clutch doing a burnout as it drove down 5th Street west toward Boulevard. I turned to look and witnessed a blue Subaru Impreza speeding away with no regard for the people that were out in the neighborhood. Witness [NAME REDACTED] yelled at [MOTORIST] to slow down as it speed by his residence at [RESIDENTIAL ADDRESS REDACTED]. I turned my vehicle around and engaged my emergency equipment to go after [MOTORIST]. [MOTORIST] pulled over at the corner of 5th and Boulevard and started getting out of his vehicle with a pizza ([MOTORIST] delivers for Pizza Hut). [MOTORIST] started to walk away from his vehicle after I asked him for his license and insurance. [MOTORIST] said "Uh, I gotta deliver this one sec". [MOTORIST] went on to say "dude, I'm running late and I've had a really shitty day". [MOTORIST] was brought back over to his vehicle were he was secured in handcuffs without incident. I placed [MOTORIST] under arrest for his driving behavior with the time of day various people outside enjoying the evening temperatures. I transported [MOTORIST] to the Edmond Jail for booking were he was cited with citation [NUMBER REDACTED] for Reckless Driving.
 
@@ -24,7 +26,7 @@ The following text reproduces the two narrative paragraphs attributed to Officer
 - The motorist's name or surname shorthand and the citation number have been replaced with bracketed labels. Name references use `[MOTORIST]`.
 - The witness's name, family name, and residential street address have been replaced with bracketed descriptions.
 - The report's first-page personal-identification table is not reproduced. The complete officer narrative is on the second page.
-- This is a text transcription with privacy substitutions, **not** a digitally redacted scan or an independently authenticated copy of the original PDF. The original agency report is retained outside the public repository. A source-file SHA-256 fingerprint has not yet been independently verified for this exhibit.
+- This is a text transcription with privacy substitutions, **not** a digitally redacted scan or an independently authenticated copy of the original PDF. The original agency report is retained outside the public repository. The evidence manifest records the original and redacted PDF fingerprints.
 
 **What this establishes:** What Officer Smith wrote in the incident narrative, including his description of the alleged driving, arrest, and telephone witness contact.
 

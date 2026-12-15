@@ -46,12 +46,14 @@ See the [evidence integrity manifest](manifest.json) for the publication-copy fi
 
 ## EPD-003: Officer Smith's incident narrative
 
-[Read the redacted narrative transcription](epd-003-smith-narrative.md)
+[Open the redacted agency report (PDF, two pages)](epd-003-public.pdf)
+
+[Read the accessible narrative transcription](epd-003-smith-narrative.md)
 
 **Source:** Edmond Police Department case summary 2026-00063467, printed October 19, 2026. The two-paragraph narrative attributed to Officer Smith appears on page 2 of the two-page report.
 
-**What this establishes:** The officer's documented version of the alleged driving, arrest and subsequent witness telephone contact. The narrative does not by itself verify those allegations or establish when the witness call occurred.
+**What this establishes:** The officer's documented version of the alleged driving, arrest and witness telephone contact. The narrative does not by itself verify those allegations or establish when the witness call occurred.
 
-**Publication treatment:** This is a searchable, privacy-redacted **transcription**, not a copy of the original PDF. The motorist's name and the witness's name and street address were replaced with bracketed labels; the source page's words are otherwise retained. The original PDF has not been placed in the public repository.
+**Publication treatment:** The two-page agency PDF is permanently redacted to protect the motorist's name, home address, vehicle plate, citation number and arrest reference, and the witness's street address. The witness and officer names remain in the PDF. The companion transcription additionally masks the witness's name. The unredacted original is retained separately.
 
-**Integrity:** The [manifest](manifest.json) records the public transcription's SHA-256 fingerprint. The original agency PDF fingerprint has not yet been independently verified.
+**Integrity:** The [manifest](manifest.json) records the SHA-256 fingerprints of the original agency PDF and redacted publication PDF.

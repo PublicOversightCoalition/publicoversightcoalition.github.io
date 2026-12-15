@@ -106,7 +106,7 @@ The Coalition considers these serious potential Fourth Amendment violations. Whe
 | Record category | Collection status | Public access |
 | --- | --- | --- |
 | Citation | Obtained | [EPD-001: Redacted citation photograph](../../evidence/oklahoma/edmond-police/index.md) |
-| Police narrative | Obtained | [EPD-003: Redacted narrative transcription](../../evidence/oklahoma/edmond-police/epd-003-smith-narrative.md) |
+| Police narrative | Obtained | [EPD-003: Redacted agency report and transcription](../../evidence/oklahoma/edmond-police/index.md#epd-003-officer-smiths-incident-narrative) |
 | CAD records | Obtained | [EPD-002: Redacted CAD report](../../evidence/oklahoma/edmond-police/index.md#epd-002-call-for-service-detail-report-cfs-948) |
 | Police video | Obtained | Not published |
 | Additional dispatch, witness-contact and policy records | Requested or under review | Not published |

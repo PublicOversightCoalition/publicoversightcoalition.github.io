@@ -29,17 +29,20 @@
     },
     {
       "id": "EPD-003",
-      "title": "Officer Smith incident narrative (redacted transcription)",
+      "title": "Officer Smith incident narrative (redacted agency report)",
       "incident_date": "2026-10-05",
       "source_type": "Agency-produced two-page police case summary, narrative appearing on page 2",
       "source_filename": "2026-63467.pdf",
-      "unredacted_original_sha256": null,
-      "source_hash_status": "Original source bytes not available for independent hash verification in this publication workflow",
+      "unredacted_original_sha256": "7d16f926b5348bf944b2834e704db143c562950e6744f2e44e3aec286a8debb3",
       "publication_copy": {
+        "path": "epd-003-public.pdf",
+        "sha256": "efd6345004e58fbf7d1cb1d5a0ef9d8bb4d36f3905203aaa69aaa0aeac52809e",
+        "size_bytes": 187113,
+        "treatment": "Permanently redacted two-page agency PDF; motorist identifiers and witness street address removed; officer and witness names retained."
+      },
+      "companion_transcription": {
         "path": "epd-003-smith-narrative.md",
-        "sha256": "8e721fa5e33bf63125152ffcd9fa0df67423c4775a166a111d43db8858c4d5e4",
-        "size_bytes": 4702,
-        "treatment": "Privacy-redacted text transcription of page 2 narrative, not an image or direct PDF redaction; motorist name, witness name/address and citation number substituted with bracketed labels"
+        "treatment": "Accessible narrative transcription with additional witness-name redactions."
       }
     }
   ]
