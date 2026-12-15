@@ -37,9 +37,9 @@
       "source_hash_status": "Original source bytes not available for independent hash verification in this publication workflow",
       "publication_copy": {
         "path": "epd-003-smith-narrative.md",
-        "sha256": "5d9faabc77750e17ff4259f41479cd36697d9aa826f55a14616714d51b2aa34f",
-        "size_bytes": 4629,
-        "treatment": "Privacy-redacted text transcription of page 2 narrative, not an image or direct PDF redaction; motorist name and witness name/address substituted with bracketed labels"
+        "sha256": "8e721fa5e33bf63125152ffcd9fa0df67423c4775a166a111d43db8858c4d5e4",
+        "size_bytes": 4702,
+        "treatment": "Privacy-redacted text transcription of page 2 narrative, not an image or direct PDF redaction; motorist name, witness name/address and citation number substituted with bracketed labels"
       }
     }
   ]
