@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "jurisdictions": {
     "active": 1,
     "development": 1,
@@ -64,29 +64,29 @@
       "id": "iowa-army-ammunition-plant",
       "title": "Iowa Army Ammunition Plant: Historical Storage and Regulatory Oversight",
       "status": "ACTIVE",
-      "phase": "ACKNOWLEDGED · RECORDS PENDING",
+      "phase": "CLARIFICATION SENT · RECORDS PENDING",
       "jurisdiction": "Federal",
       "region": "IOWA",
       "href": "federal/investigations/iowa-army-ammunition-plant/",
       "lead": false,
-      "last_updated": "2026-12-14",
+      "last_updated": "2026-12-16",
       "question": "Could earlier inspection, storage controls or regulatory intervention have prevented the emergency?",
-      "summary": "We're examining historical inspections, storage conditions and corrective actions, separately from the emergency disposal decision. EPA acknowledged our records request and assigned it to Region 7.",
-      "wire": "EPA acknowledgment December 14; consultation extension invoked"
+      "summary": "After reviewing EPA's recommended public sources, we clarified our request for historical oversight records while excluding identical copies of identified public documents.",
+      "wire": "December 16 clarification submitted; processing resumption pending"
     },
     {
       "id": "federal-foia-accessibility",
       "title": "Federal FOIA Accessibility and Requester Privacy",
       "status": "ACTIVE",
-      "phase": "EMAIL ACKNOWLEDGMENT VERIFIED · RECORDS PENDING",
+      "phase": "EMAIL DETERMINATION RECEIVED · RECORDS PENDING",
       "jurisdiction": "Federal",
       "region": "NATIONWIDE",
       "href": "federal/investigations/federal-foia-accessibility/",
       "lead": false,
-      "last_updated": "2026-12-14",
+      "last_updated": "2026-12-16",
       "question": "Can a person without a mailing address, phone or identification meaningfully request nonpersonal federal records?",
-      "summary": "EPA accepted our minimal-contact request and emailed its formal acknowledgment without requiring activation of a portal account. Records delivery without additional authentication remains unverified.",
-      "wire": "Email acknowledgment verified; delivery clarification requested"
+      "summary": "EPA accepted a minimal-contact request and delivered its acknowledgment, fee determination and clarification letter by email without portal activation. Records delivery remains unverified.",
+      "wire": "Fee determination received by email; clarification submitted December 16"
     }
   ],
   "public_records": {
