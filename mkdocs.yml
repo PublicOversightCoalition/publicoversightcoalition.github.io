@@ -24,6 +24,9 @@ theme:
     - search.suggest
     - search.highlight
 
+hooks:
+  - tools/public_state/social_previews.py
+
 plugins:
   - search
 
@@ -70,6 +73,7 @@ nav:
   - Explore:
       - Start here: jurisdictions/index.md
       - 'California: Active': california/README.md
+      - California agency registry: california/agencies.md
       - 'Federal: In development': jurisdictions/federal.md
       - Facility & policy registry: registry/index.md
   - Field Guides:
@@ -99,6 +103,7 @@ nav:
   - Initiatives:
       - Overview: initiatives/index.md
       - Body-Worn Camera Recording Integrity: initiatives/body-worn-camera-recording-integrity.md
+      - Audio-muting policy index: initiatives/audio-muting-policy-index.md
       - SB 691 legislative history: initiatives/sb691-legislative-history.md
   - Public Records:
       - Start here: open-government/public-records.md
@@ -113,6 +118,7 @@ nav:
       - Facility research method: registry/method.md
       - Forum map standard: registry/forum-map-method.md
       - Registry data model: registry/data-model.md
+      - Agency data model: registry/agency-data-model.md
       - California research:
           - Federal baseline and California constitutional overlay: california/constitutional-foundations.md
           - Authority index: california/AUTHORITY-INDEX.md

@@ -28,6 +28,10 @@ California is the initial scope. Potential applicability elsewhere is a later re
 - Consult relevant civil-rights, public-defense, privacy, medical and law-enforcement stakeholders.
 - Evaluate the feasibility of amending existing law, including recording continuity, audit logs, preservation, oversight and enforcement.
 
+## Statewide policy research
+
+[California body-camera audio-muting policy index](audio-muting-policy-index.md) compares written policy and technical capability using canonical agency records.
+
 ## Starting sources
 
 | Source | Research purpose |
@@ -40,7 +44,7 @@ The hearing includes testimony from California Public Defenders Association and 
 
 ## Legislative research
 
-[Read our SB 691 legislative history and source register](sb691-legislative-history.md), including the amendment chronology, committee concerns and outstanding correspondence.
+[Read our SB 691 legislative history and source register](sb691-legislative-history.md), including the amendment chronology, original stakeholder positions and recording-preservation provisions.
 
 ## Open questions
 

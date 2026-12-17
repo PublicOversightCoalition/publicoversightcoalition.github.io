@@ -13,6 +13,37 @@
         "treatment": "Redacted and annotated photograph; EXIF and XMP metadata segments removed without re-encoding image data"
       },
       "unredacted_original_sha256": null
+    },
+    {
+      "id": "EPD-002",
+      "title": "Call for Service Detail Report (CFS 948)",
+      "incident_date": "2026-10-05",
+      "source_type": "Agency-produced CAD report",
+      "unredacted_original_sha256": "3ff1c6296e78f9e88c396dfcf052aab2ae61d13e0962d67a957be88500cf03e3",
+      "publication_copy": {
+        "path": "epd-002-public.pdf",
+        "sha256": "8965369f10997a268460e4d4f49af402fe588bb114fe49cdee64b6a286090fa5",
+        "treatment": "Redacted PDF approved for publication",
+        "size_bytes": 398098
+      }
+    },
+    {
+      "id": "EPD-003",
+      "title": "Officer Smith incident narrative (redacted agency report)",
+      "incident_date": "2026-10-05",
+      "source_type": "Agency-produced two-page police case summary, narrative appearing on page 2",
+      "source_filename": "2026-63467.pdf",
+      "unredacted_original_sha256": "7d16f926b5348bf944b2834e704db143c562950e6744f2e44e3aec286a8debb3",
+      "publication_copy": {
+        "path": "epd-003-public.pdf",
+        "sha256": "efd6345004e58fbf7d1cb1d5a0ef9d8bb4d36f3905203aaa69aaa0aeac52809e",
+        "size_bytes": 187113,
+        "treatment": "Permanently redacted two-page agency PDF; motorist identifiers and witness street address removed; officer and witness names retained."
+      },
+      "companion_transcription": {
+        "path": "epd-003-smith-narrative.md",
+        "treatment": "Accessible narrative transcription with additional witness-name redactions."
+      }
     }
   ]
 }

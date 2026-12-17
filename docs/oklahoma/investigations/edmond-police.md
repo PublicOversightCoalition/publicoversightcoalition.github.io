@@ -1,15 +1,26 @@
 ---
 title: "Edmond Police Department: Arrested, jailed, and vehicle impounded for alleged reckless driving in apparent violation of Oklahoma's sign-and-release statute"
+social_title: "Delivery Driver Jailed in Apparent Violation of Oklahoma Law"
+social_description: 'Police jailed a delivery driver who reports he was never offered the chance to sign his citation. His vehicle was impounded; a formal complaint raises 16 allegations.'
+social_image_title: "Jailed instead of released."
+social_image_subtitle: "Apparent violation of Oklahoma's mandatory cite-and-release law."
+social_category: "Edmond, Oklahoma | Investigation"
 ---
 
 # Edmond Police Department: Arrested, jailed, and vehicle impounded for alleged reckless driving in apparent violation of Oklahoma's sign-and-release statute
 
 **Jurisdiction:** Edmond, Oklahoma  
 **Incident date:** October 5, 2026  
-**Status:** ACTIVE · RECORDS PENDING  
-**Last updated:** 2026-11-24
+**Status:** ACTIVE · COMPLAINT SUBMITTED  
+**Last updated:** 2026-12-09
 
 [Back to Research & Investigations](../../investigations/index.md)
+
+## December 9, 2026: Formal complaint submitted
+
+Following a review of departmental records, police recordings, applicable laws and departmental policies, the Public Oversight Coalition submitted a formal citizen complaint to the Edmond Police Department's Professional Responsibility office.
+
+The complaint identifies 16 allegations and requests supervisory review and examination of evidentiary integrity. Acknowledgment and assignment of a complaint tracking number remain pending. These allegations have not been adjudicated or sustained by the department.
 
 ## What happened and why we opened this
 
@@ -30,11 +41,12 @@ The Coalition has obtained police narrative records, a citation, computer-aided 
 | Date or time | Event or record |
 | --- | --- |
 | October 5, 2026 | Traffic encounter, arrest and vehicle impoundment |
-| 6:56:29 PM local time | Reported CAD entry indicating custody |
-| 6:56:42 PM local time | Reported CAD entry requesting a wrecker, 13 seconds later |
+| 6:56:29 PM local time | CAD entry: Unit 382 In Custody |
+| 6:56:42 PM local time | CAD entry: WRECKER FOR IMPOUND, 13 seconds later |
 | October 9, 2026 | Initial public records request submitted |
 | October 29, 2026 | Initial narrative production; video access remained outstanding |
 | November 2026 | Police video obtained; follow-up records sought |
+| December 9, 2026 | Formal citizen complaint submitted; acknowledgment pending |
 
 The CAD interval is relevant to the sequence of decisions, but does not by itself establish the officer's reasoning or the legality of the tow. The citation entry and the reported lack of an opportunity to sign warrant separate review. The timing of additional witness information is also being examined against the arrest timeline.
 
@@ -94,8 +106,8 @@ The Coalition considers these serious potential Fourth Amendment violations. Whe
 | Record category | Collection status | Public access |
 | --- | --- | --- |
 | Citation | Obtained | [EPD-001: Redacted citation photograph](../../evidence/oklahoma/edmond-police/index.md) |
-| Police narrative | Obtained | Not published |
-| CAD records | Obtained | Not published |
+| Police narrative | Obtained | [EPD-003: Redacted agency report and transcription](../../evidence/oklahoma/edmond-police/index.md#epd-003-officer-smiths-incident-narrative) |
+| CAD records | Obtained | [EPD-002: Redacted CAD report](../../evidence/oklahoma/edmond-police/index.md#epd-002-call-for-service-detail-report-cfs-948) |
 | Police video | Obtained | Not published |
 | Additional dispatch, witness-contact and policy records | Requested or under review | Not published |
 
@@ -105,6 +117,6 @@ Original records obtained through Oklahoma's Open Records Act are retained separ
 
 ## Next steps
 
-Reconcile the original records and recordings, establish the sequence of arrest and witness contact, review the applicable legal and policy authorities, and seek the department's response to specific evidence-based questions. Publish supported findings and privacy-reviewed evidence as appropriate.
+Await acknowledgment of the citizen complaint and the department's administrative response. Additional records remain outstanding, including evidence relevant to the timing of witness contact. Publish supported findings and privacy-reviewed evidence as appropriate.
 
 This is an incident-specific Oklahoma investigation, not an activation of a statewide Oklahoma Field Guide.

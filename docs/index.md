@@ -1,5 +1,9 @@
 ---
 title: The Public Oversight Coalition
+social_title: "Public Oversight Coalition | Accountability begins with evidence"
+social_image_title: "Accountability begins with evidence."
+social_description: "Independent investigations, traceable government records and constitutional field guides. Examine the evidence for yourself."
+social_category: "Independent public-interest research"
 hide:
   - toc
   - navigation

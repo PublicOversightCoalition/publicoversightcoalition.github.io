@@ -4,6 +4,8 @@
 
 [Recording public officials](recording-public-officials.md) · [Police encounters](police-encounters.md) · [Public libraries](public-libraries.md) · [Public meetings](public-meetings.md) · [Public records](public-records-evidence-preservation.md)
 
+[California law enforcement agency registry](agencies.md)
+
 ## For readers who want the research details
 
 **Research baseline:** September 30, 2026
