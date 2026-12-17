@@ -28,6 +28,10 @@ California is the initial scope. Potential applicability elsewhere is a later re
 - Consult relevant civil-rights, public-defense, privacy, medical and law-enforcement stakeholders.
 - Evaluate the feasibility of amending existing law, including recording continuity, audit logs, preservation, oversight and enforcement.
 
+## Statewide policy research
+
+[California body-camera audio-muting policy index](audio-muting-policy-index.md) compares written policy and technical capability using canonical agency records.
+
 ## Starting sources
 
 | Source | Research purpose |
