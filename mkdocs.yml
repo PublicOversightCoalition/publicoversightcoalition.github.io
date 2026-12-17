@@ -24,6 +24,9 @@ theme:
     - search.suggest
     - search.highlight
 
+hooks:
+  - tools/public_state/social_previews.py
+
 plugins:
   - search
 

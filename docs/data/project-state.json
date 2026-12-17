@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-11-25",
+  "updated": "2026-12-16",
   "jurisdictions": {
     "active": 1,
     "development": 1,
@@ -49,44 +49,44 @@
       "id": "edmond-police",
       "title": "Edmond Police Department: Arrested, jailed, and vehicle impounded for alleged reckless driving in apparent violation of Oklahoma's sign-and-release statute",
       "status": "ACTIVE",
-      "phase": "EVIDENCE PUBLISHED · RECORDS PENDING",
+      "phase": "COMPLAINT SUBMITTED · ACKNOWLEDGMENT PENDING",
       "jurisdiction": "Oklahoma",
       "region": "EDMOND",
       "href": "oklahoma/investigations/edmond-police/",
       "lead": false,
-      "last_updated": "2026-11-24",
+      "last_updated": "2026-12-09",
       "question": "Why did the officer mark the defendant's signature line Jailed rather than obtain a promise to appear, and did the statutory release requirement apply?",
-      "summary": "We're examining apparent noncompliance with Oklahoma's mandatory release procedure and serious potential Fourth Amendment violations involving the arrest, detention, and vehicle seizure.",
-      "wire": "First citation exhibit published; additional records pending",
+      "summary": "A formal citizen complaint identifying 16 allegations and requesting supervisory review has been submitted. The department's response and additional records remain pending.",
+      "wire": "Formal citizen complaint submitted December 9; acknowledgment pending",
       "evidence_href": "evidence/oklahoma/edmond-police/"
     },
     {
       "id": "iowa-army-ammunition-plant",
       "title": "Iowa Army Ammunition Plant: Historical Storage and Regulatory Oversight",
       "status": "ACTIVE",
-      "phase": "INITIAL RESEARCH",
+      "phase": "CLARIFICATION SENT · RECORDS PENDING",
       "jurisdiction": "Federal",
       "region": "IOWA",
       "href": "federal/investigations/iowa-army-ammunition-plant/",
       "lead": false,
-      "last_updated": "2026-11-25",
+      "last_updated": "2026-12-16",
       "question": "Could earlier inspection, storage controls or regulatory intervention have prevented the emergency?",
-      "summary": "We're examining historical inspections, storage conditions and corrective actions, separately from the emergency disposal decision.",
-      "wire": "Investigation opened; source and records request preparation"
+      "summary": "After reviewing EPA's recommended public sources, we clarified our request for historical oversight records while excluding identical copies of identified public documents.",
+      "wire": "December 16 clarification submitted; processing resumption pending"
     },
     {
       "id": "federal-foia-accessibility",
       "title": "Federal FOIA Accessibility and Requester Privacy",
       "status": "ACTIVE",
-      "phase": "INITIAL RESEARCH",
+      "phase": "EMAIL DETERMINATION RECEIVED · RECORDS PENDING",
       "jurisdiction": "Federal",
       "region": "NATIONWIDE",
       "href": "federal/investigations/federal-foia-accessibility/",
       "lead": false,
-      "last_updated": "2026-11-25",
+      "last_updated": "2026-12-16",
       "question": "Can a person without a mailing address, phone or identification meaningfully request nonpersonal federal records?",
-      "summary": "We're comparing agency submission procedures, personal information requirements and accessibility accommodations.",
-      "wire": "Investigation opened; source and records request preparation"
+      "summary": "EPA accepted a minimal-contact request and delivered its acknowledgment, fee determination and clarification letter by email without portal activation. Records delivery remains unverified.",
+      "wire": "Fee determination received by email; clarification submitted December 16"
     }
   ],
   "public_records": {
